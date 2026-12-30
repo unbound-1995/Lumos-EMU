@@ -3,7 +3,7 @@
 A fast, clean emulator for Game Boy, Game Boy Color and Game Boy Advance on Windows.
 Its emulation core is written from scratch.
 
-![The library](library.png)
+![The library](dd045ecb-01cf-4231-bf7c-5586ccb34672.png)
 
 ## Download
 
@@ -28,9 +28,9 @@ Choose **More info**, then **Run anyway**.
 
 | | |
 |---|---|
-| ![A game](game.png) | ![The rewind timeline](rewind.png) |
+| ![A game](a10640b1-5677-4778-9688-12e533b93fee.png) | ![The rewind timeline](42c4365f-be56-4d7a-a6fd-d1a97f9d7cb0.png) |
 
-![Controls](controls.png)
+![Controls](d6618576-9f6e-4fd6-b5b4-4a8c7c883bed.png)
 
 ## Games
 
