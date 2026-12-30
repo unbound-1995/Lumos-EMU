@@ -3,11 +3,11 @@
 A fast, clean emulator for Game Boy, Game Boy Color and Game Boy Advance on Windows.
 Its emulation core is written from scratch.
 
-![The library](images/library.png)
+![The library](library.png)
 
 ## Download
 
-Get the latest version from the [Releases](../../releases/latest) page and run it.
+Get the latest version from the [Releases](https://github.com/unbound-1995/Lumos-EMU/releases/latest) page and run it.
 There is nothing to install. **Settings > Gameplay > Check for updates** tells you when there is a newer one.
 
 Windows may show a "Windows protected your PC" notice the first time, because the program is new and not signed.
@@ -28,9 +28,9 @@ Choose **More info**, then **Run anyway**.
 
 | | |
 |---|---|
-| ![A game](images/game.png) | ![The rewind timeline](images/rewind.png) |
+| ![A game](game.png) | ![The rewind timeline](rewind.png) |
 
-![Controls](images/controls.png)
+![Controls](controls.png)
 
 ## Games
 
@@ -39,12 +39,12 @@ Lumos EMU does not come with games or BIOS files. Use copies you have made from 
 ## Something not working?
 
 Turn on **Settings > Gameplay > Debug log** and play until it happens again, pressing **F1** at that moment.
-Then open an [issue](../../issues) with the name of the game and attach the log. It lists file names, but not folders.
+Then open an [issue](https://github.com/unbound-1995/Lumos-EMU/issues) with the name of the game and attach the log. It lists file names, but not folders.
 
 ## License
 
-Free to use. The source code is not public and may not be copied or reused. See [LICENSE.txt](LICENSE.txt).
-Open-source components are listed in [THIRD-PARTY.txt](THIRD-PARTY.txt).
+Free to use. The source code is not public and may not be copied or reused. See [LICENSE.txt](https://github.com/unbound-1995/Lumos-EMU/blob/main/LICENSE.txt).
+Open-source components are listed in [THIRD-PARTY.txt](https://github.com/unbound-1995/Lumos-EMU/blob/main/THIRD-PARTY.txt).
 
 Lumos EMU is an independent project with no connection to Nintendo. Game Boy, Game Boy Color and
 Game Boy Advance are trademarks of Nintendo.
