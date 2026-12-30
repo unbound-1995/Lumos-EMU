@@ -1,0 +1,18 @@
+Lumos EMU
+Copyright (c) 2026 Unbound1995. All rights reserved.
+
+You may download the Lumos EMU program and use it for free, on as many
+computers as you like.
+
+You may not, without written permission from Unbound1995:
+  - copy, publish or reuse its source code, in whole or in part
+  - change the program, or make other programs from it
+  - sell it, or include it in something that is sold
+  - offer it for download elsewhere; please link to the official page instead
+
+Lumos EMU includes open-source components that belong to their own authors and
+stay under their own licenses. Nothing here limits the rights those licenses
+give you. They are listed in THIRD-PARTY.txt.
+
+The program is provided as is, without warranty of any kind. The author is not
+liable for any damage or loss of data that comes from using it.

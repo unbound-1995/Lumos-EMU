@@ -1,1 +1,52 @@
-# Lumos-EMU
+# Lumos EMU
+
+A fast, clean emulator for Game Boy, Game Boy Color and Game Boy Advance on Windows.
+Its emulation core is written from scratch.
+
+![The library](images/library.png)
+
+## Download
+
+Get the latest version from the [Releases](../../releases/latest) page and run it.
+There is nothing to install. **Settings > Gameplay > Check for updates** tells you when there is a newer one.
+
+Windows may show a "Windows protected your PC" notice the first time, because the program is new and not signed.
+Choose **More info**, then **Run anyway**.
+
+## What it does
+
+- Plays GBA, GBC and GB games, each in its own window
+- Rewind on a picture timeline: pause, pick a moment and carry on from there
+- Instant response, which hides the delay between a button and the picture
+- Cheats for GameShark, Action Replay, CodeBreaker and Game Genie, recognized automatically
+- One ROM folder that Lumos looks through by itself, with box art for your games
+- Save states, plus importing and exporting `.sav` files
+- PlayStation, Xbox and other controllers, with a live button test
+- Can wait in the tray while you play
+- OpenGL or Vulkan graphics
+- Optional BIOS files; games run without them
+
+| | |
+|---|---|
+| ![A game](images/game.png) | ![The rewind timeline](images/rewind.png) |
+
+![Controls](images/controls.png)
+
+## Games
+
+Lumos EMU does not come with games or BIOS files. Use copies you have made from your own cartridges and console.
+
+## Something not working?
+
+Turn on **Settings > Gameplay > Debug log** and play until it happens again, pressing **F1** at that moment.
+Then open an [issue](../../issues) with the name of the game and attach the log. It lists file names, but not folders.
+
+## License
+
+Free to use. The source code is not public and may not be copied or reused. See [LICENSE.txt](LICENSE.txt).
+Open-source components are listed in [THIRD-PARTY.txt](THIRD-PARTY.txt).
+
+Lumos EMU is an independent project with no connection to Nintendo. Game Boy, Game Boy Color and
+Game Boy Advance are trademarks of Nintendo.
+
+Made by Unbound1995
